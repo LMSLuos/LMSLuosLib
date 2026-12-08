@@ -1,4 +1,23 @@
-/*byLMSLuos,updated2026.12.8_01*/
+/*byLMSLuos,updated2026.12.9_01*/
+
+/*font*/
+@font-face {
+    font-family: 'Minecraft';
+    src: 
+      url('https://dl.lmsluos.com/d/QZ_WA/font/MinecraftAE.woff') format('woff'),
+      url('https://cdn.jsdmirror.cn/gh/LMSLuos/LMSOFSv4/File/MinecraftAE.woff') format('woff'), 
+      url('https://dl.lmsluos.com/d/FB_LC/LLLsCISW/MinecraftAE.woff') format('woff'),
+      url('https://gh.fs4.lms.cc.cd/File/MinecraftAE.woff') format('woff');
+}
+@font-face {
+	font-family: 'fzys';
+	src: 
+	  url('https://dl.lmsluos.com/d/QZ_WA/font/FZYaSongJ.woff') format('woff'),
+	  url('https://cdn.jsdmirror.cn/gh/LMSLuos/LMSOFSv4/font/FZYaSongJ.woff') format('woff'),
+	  url('https://dl.lmsluos.com/d/FB_LC/LLLsCISW/FZYaSongJ.woff') format('woff');
+}
+
+/*element*/
 hid,.hid{
 	display:none !important;
 }
