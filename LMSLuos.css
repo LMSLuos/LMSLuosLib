@@ -1,0 +1,28 @@
+/*byLMSLuos,updated2026.12.8_01*/
+hid,.hid{
+	display:none !important;
+}
+op5,.op5{
+	opacity:0.5 !important;
+}
+op0,.op0{
+	opacity:0 !important;
+}
+err,.err{
+	color:red !important;
+	font-weight:bold !important;
+}
+warn,.warn{
+	color:red !important;
+}
+info{
+  color:#00bfff !important;
+}
+kuang{
+  border: solid !important;
+  border-color: white !important;
+  border-width: 1px !important;
+}
+aline{
+  white-space: nowrap !important;
+}
