@@ -1,4 +1,7 @@
-/*byLMSLuos,updated2026.12.9_01*/
+/*
+byLMSLuos,updated2026.12.9_02
+Get more information from https://LMSLuos.com/project/LMSLuosLib or https://project.洛.ink/LMSLuosLib
+*/
 
 /*font*/
 @font-face {
@@ -16,6 +19,22 @@
 	  url('https://cdn.jsdmirror.cn/gh/LMSLuos/LMSOFSv4/font/FZYaSongJ.woff') format('woff'),
 	  url('https://dl.lmsluos.com/d/FB_LC/LLLsCISW/FZYaSongJ.woff') format('woff');
 }
+@font-face {
+	font-family: 'fzlt';
+	src: 
+	  url('https://dl.lmsluos.com/d/QZ_WA/font/FZLanTingHeiS-R-GB.woff') format('woff');
+}
+@font-face {
+	font-family: 'FZLanTingHeiS';
+	src: 
+	  url('https://dl.lmsluos.com/d/QZ_WA/font/FZLanTingHeiS-R-GB.woff') format('woff');
+}
+@font-face {
+	font-family: 'FZLanTingHeiS-R-GB';
+	src: 
+	  url('https://dl.lmsluos.com/d/QZ_WA/font/FZLanTingHeiS-R-GB.woff') format('woff');
+}
+
 
 /*element*/
 hid,.hid{
